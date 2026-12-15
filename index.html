@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>여의도황소곱창 여의도 본점 | 33년 전통 한우 생 소곱창</title>
-  <meta name="description" content="여의도 샛강역 2번 출구 도보 4분, 33년 전통 생 소곱창 전문점 여의도황소곱창 여의도 본점. 숯불 초벌 후 직원이 직접 구워주는 모듬곱창(59,000원), 한우곱창전골(57,000원), 룸 및 50~70명 단체 회식 대관 완비." />
+  <meta name="description" content="여의도 샛강역 2번 출구 도보 4분, 33년 전통 생 소곱창 전문점 여의도황소곱창 여의도 본점. 숯불 초벌 후 직원이 직접 구워주는 모듬곱창(59,000원), 한우곱창전골(57,000원), 룸 및 50~70명 단체 회식 대관 완비. 12월 연말 콜키지 프리 이벤트(12.15~12.31, 네이버 플레이스 쿠폰 사용 시) 진행." />
   <meta property="og:title" content="여의도황소곱창 여의도 본점 | 33년 전통 소곱창 전문점" />
   <meta property="og:description" content="샛강역 도보 4분 · 숯불 초벌 & 직원 직접 구이 · 프라이빗 룸 14인 · 최대 70명 회식 대관 · 주차 3,000원 공제" />
   <meta property="og:type" content="restaurant.restaurant" />
@@ -99,6 +99,11 @@
         "@type": "Question",
         "name": "직접 구워주나요? 단체 회식이나 룸 예약도 가능한가요?",
         "acceptedAnswer": { "@type": "Answer", "text": "네, 모든 구이 메뉴는 숯불 초벌 후 직원이 테이블에서 직접 구워드립니다. 프라이빗 룸(14인)은 물론 50~70명 규모의 연말·직장인 단체 대관도 가능하며 앰프와 PPT 설비를 갖추고 있습니다." }
+      },
+      {
+        "@type": "Question",
+        "name": "콜키지 프리(술 병 반입) 이벤트가 있나요?",
+        "acceptedAnswer": { "@type": "Answer", "text": "2026년 12월 15일부터 12월 31일까지 12월 연말 콜키지 프리 이벤트를 진행합니다. 네이버 플레이스 쿠폰을 사용하시면 콜키지 프리 혜택이 적용되며, 이벤트 기간 외 콜키지 비용과 조건은 매장(0507-1406-4450)으로 문의해 주세요." }
       }
     ]
   }
@@ -412,6 +417,57 @@
       color: #ded5c8;
     }
 
+    /* Event Banner */
+    .event-box {
+      background: linear-gradient(135deg, rgba(185, 56, 34, 0.18), var(--surface));
+      border: 1px solid rgba(217, 167, 90, 0.42);
+      border-radius: 22px;
+      padding: 28px 26px;
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 20px;
+      align-items: center;
+    }
+    @media (max-width: 720px) {
+      .event-box { grid-template-columns: 1fr; padding: 24px 20px; }
+    }
+    .event-badge {
+      display: inline-block;
+      font-size: 11.5px;
+      font-weight: 800;
+      color: #fff;
+      background: var(--crimson);
+      padding: 3px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+      letter-spacing: 0.02em;
+    }
+    .event-title {
+      margin: 0 0 8px;
+      font-size: clamp(19px, 2.6vw, 22px);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+    .event-desc {
+      margin: 0 0 14px;
+      font-size: 14.5px;
+      color: #ded5c8;
+    }
+    .event-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      font-size: 12.5px;
+      color: var(--gold);
+      font-weight: 700;
+    }
+    .event-meta span {
+      background: var(--gold-soft);
+      border: 1px solid rgba(217, 167, 90, 0.35);
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+
     /* FAQ */
     .faq-item {
       background: var(--surface);
@@ -439,6 +495,7 @@
         여의도황소곱창 <span class="brand-tag">33년 전통 본점</span>
       </div>
       <div class="nav-links">
+        <a href="#event" style="color: var(--gold); font-weight: 700;">12월 혜택</a>
         <a href="#gallery">매장 화보</a>
         <a href="#menu">메뉴·가격</a>
         <a href="#group">단체·룸</a>
@@ -451,7 +508,7 @@
     <img class="hero-bg" referrerpolicy="no-referrer" src="https://search.pstatic.net/common/?autoRotate=true&type=w560_sharpen&src=https%3A%2F%2Fldb-phinf.pstatic.net%2F20260109_227%2F17679260196643c1Ab_PNG%2FKakaoTalk_20260109_113128732.png" alt="여의도황소곱창 숯불 초벌 구이" />
     <div class="hero-grad"></div>
     <div class="hero-content">
-      <div class="eyebrow">★ 네이버 평점 4.92 · 방문자 리뷰 1,321건</div>
+      <div class="eyebrow">★ 네이버 평점 4.92 · 방문자 리뷰 1,334건</div>
       <h1>33년 세월이 빚은<br/>여의도의 진짜 생 소곱창</h1>
       <p>참숯 초벌로 잡내 없이 고소함을 살리고, 전문 직원이 테이블에서 먹기 좋게 직접 구워드립니다. 샛강역 2번 출구 도보 4분, 여의도 직장인 회식과 소중한 모임을 위한 최상의 한 판을 만나보세요.</p>
       <div class="hero-cta">
@@ -482,6 +539,24 @@
       </div>
     </div>
   </div>
+
+  <section id="event" class="container" style="padding-top: 40px; padding-bottom: 0;">
+    <div class="event-box">
+      <div>
+        <div class="event-badge">12월 연말 이벤트</div>
+        <h2 class="event-title">콜키지 프리로 더 즐겁게! 여의도 회식은 여기 🍷</h2>
+        <p class="event-desc">좋아하는 술 챙겨 오셔서 참숯 곱창과 함께 즐기세요. 겉은 바삭하고 속은 고소한 곱창에 시원한 술 한잔이면 연말 회식 분위기가 살아납니다.<br/><strong style="color: var(--gold);">12월 연말 콜키지 프리 이벤트 · 2026.12.15 ~ 12.31 · 네이버 플레이스 쿠폰 사용 시 적용</strong></p>
+        <div class="event-meta">
+          <span>기간 2026.12.15(화) ~ 12.31(목)</span>
+          <span>네이버 플레이스 쿠폰 사용 시</span>
+          <span>연말 회식 · 단체 모임 환영</span>
+        </div>
+      </div>
+      <div>
+        <a class="btn btn-gold" href="https://pcmap.place.naver.com/restaurant/18572584/home" target="_blank" rel="noopener">네이버 플레이스에서 쿠폰 확인</a>
+      </div>
+    </div>
+  </section>
 
   <section id="gallery" class="container">
     <div class="sec-head">
@@ -612,6 +687,10 @@
     <div class="faq-item">
       <div class="faq-q">Q. 주차는 어떻게 이용하나요?</div>
       <p class="faq-a">에리트빌딩 및 인근 유료 주차장 이용 후, 매장 결제 시 말씀해 주시면 주차비 3,000원을 빼드립니다.</p>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">Q. 콜키지(술 병 반입)가 되나요?</div>
+      <p class="faq-a">2026년 12월 15일~31일 <strong style="color: var(--gold);">12월 연말 콜키지 프리 이벤트</strong> 기간에는 네이버 플레이스 쿠폰을 사용하시면 콜키지 프리 혜택을 받으실 수 있습니다. 이벤트 기간 외 콜키지 비용·조건은 매장(0507-1406-4450)으로 문의해 주세요.</p>
     </div>
     <div class="faq-item">
       <div class="faq-q">Q. 직접 구워주시나요? 웨이팅이나 예약은 어떻게 하나요?</div>
